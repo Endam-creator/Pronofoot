@@ -305,6 +305,60 @@
     *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   }
   :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+  /* ---------- UN MATCH EN IMAGES (maquettes de messages Discord) ---------- */
+  .dcx-steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+  .dcx-step{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .dcx-when{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .dcx-num{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:#1a1204;font-size:13px;letter-spacing:0}
+  .dcx-screen{background:#313338;border:1px solid #1e1f22;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(0,0,0,.7);flex:1;font-family:var(--sans)}
+  .dcx-chan{background:#2b2d31;color:#b5bac1;font-size:12.5px;font-weight:700;padding:9px 14px;border-bottom:1px solid #1e1f22}
+  .dcx-msg{display:flex;gap:10px;padding:12px 12px 14px}
+  .dcx-av{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:900;color:#1a1204;background:linear-gradient(135deg,var(--gold),var(--gold-deep))}
+  .dcx-body{min-width:0;flex:1}
+  .dcx-name{font-size:13px;font-weight:700;color:#f2f3f5;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dcx-app{background:#5865f2;color:#fff;font-size:9px;font-weight:800;padding:1px 4px;border-radius:3px;vertical-align:2px}
+  .dcx-time{color:#949ba4;font-size:10.5px;font-weight:500;margin-left:2px}
+  .dcx-embed{background:#2b2d31;border-left:4px solid var(--bar);border-radius:4px;padding:10px 11px;font-size:12.5px;color:#dbdee1;line-height:1.5}
+  .dcx-embed p{margin:4px 0}
+  .dcx-title{font-weight:800;color:#f2f3f5;font-size:13px;margin-bottom:4px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .dcx-vs{background:#f0a020;color:#1a1204;font-size:10px;font-weight:900;padding:1px 4px;border-radius:3px}
+  .dcx-small{font-size:11.5px;color:#b5bac1}
+  .dcx-embed code{background:#1e1f22;border-radius:3px;padding:0 4px;font-size:11.5px;color:#dbdee1}
+  .dcx-foot{margin-top:8px;font-size:10.5px;color:#949ba4}
+  .dcx-btns{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+  .dcx-btns span{font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:4px}
+  .dcx-btns .b1{background:#5865f2;color:#fff}
+  .dcx-btns .b2{background:#4e5058;color:#fff}
+  .dcx-bars{display:grid;gap:5px;margin:8px 0}
+  .dcx-bars div{display:grid;grid-template-columns:62px 1fr 16px;align-items:center;gap:7px;font-size:11.5px}
+  .dcx-bars i{display:block;height:7px;border-radius:4px;background:#1e1f22;position:relative;overflow:hidden}
+  .dcx-bars i::after{content:"";position:absolute;inset:0;width:var(--v);border-radius:4px;background:linear-gradient(90deg,var(--gold-deep),var(--gold))}
+  .dcx-bars em{font-style:normal;font-weight:800;color:#f2f3f5;text-align:right}
+  .dcx-picks{display:grid;gap:4px;font-size:11.5px}
+  .dcx-at{color:#c9cdfb;background:rgba(88,101,242,.3);border-radius:3px;padding:0 3px;font-weight:600;white-space:nowrap}
+  .dcx-live{width:8px;height:8px;border-radius:50%;background:var(--live);box-shadow:0 0 0 0 rgba(255,71,87,.6);animation:dcxPulse 1.6s infinite}
+  @keyframes dcxPulse{0%{box-shadow:0 0 0 0 rgba(255,71,87,.6)}70%{box-shadow:0 0 0 8px rgba(255,71,87,0)}100%{box-shadow:0 0 0 0 rgba(255,71,87,0)}}
+  .dcx-score{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 2px;font-weight:800;color:#f2f3f5}
+  .dcx-score span{font-size:12.5px}
+  .dcx-score b{font-family:var(--display);font-size:30px;letter-spacing:.02em;color:var(--white)}
+  .dcx-min{font-size:11.5px;color:#b5bac1;margin-bottom:6px;text-align:center}
+  .dcx-facts{display:grid;gap:2px;font-size:11.5px;border-top:1px solid #3f4147;padding-top:6px}
+  .dcx-facts .r{text-align:right}
+  .dcx-shame{margin-top:6px!important;padding-top:6px;border-top:1px solid #3f4147}
+  .dcx-shame i{color:#b5bac1}
+  .dcx-gif{margin-top:8px;height:56px;border-radius:6px;display:grid;place-items:center;font-size:11px;font-weight:900;letter-spacing:.2em;color:rgba(255,255,255,.85);
+    background:radial-gradient(60% 80% at 30% 30%,rgba(255,255,255,.18),transparent 60%),linear-gradient(135deg,#6d4c41,#3e2723 55%,#8d6e63)}
+  .dcx-cap{font-size:14px;color:var(--silver);line-height:1.5}
+  .dcx-cap b{color:var(--white)}
+  .dcx-swipe{display:none;text-align:center;font-size:12.5px;font-weight:700;color:var(--gold);margin:-24px 0 14px}
+  .dcx-note{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
+  @media(max-width:1000px){ .dcx-steps{grid-template-columns:repeat(2,1fr)} }
+  @media(max-width:620px){
+    .dcx-steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -22px;padding:0 22px 10px;scrollbar-width:none}
+    .dcx-steps::-webkit-scrollbar{display:none}
+    .dcx-step{flex:0 0 84%;scroll-snap-align:center}
+    .dcx-swipe{display:block}
+  }
 </style>
 </head>
 <body>
@@ -318,6 +372,7 @@
     </a>
     <nav class="nav-links">
       <a href="#features">Fonctionnalités</a>
+      <a href="#en-images">En images</a>
       <a href="#comparatif">Pourquoi nous ?</a>
       <a href="#ton-serveur">Ton serveur</a>
       <a href="#commandes">Commandes</a>
@@ -386,6 +441,120 @@
         <p>Pas de VIP, pas de passe-droit. Un seul classement pour tout le monde — le meilleur pronostiqueur gagne.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- UN MATCH EN IMAGES -->
+<section id="en-images" class="dcx">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Un match sur PronoFoot</span>
+      <h2>Du coup d'envoi au Mur de la Honte</h2>
+      <p>Voilà ce que ton serveur voit défiler pendant une soirée de Ligue 1. Tout est automatique : le bot publie, compte et chambre tout seul.</p>
+    </div>
+
+    <p class="dcx-swipe" aria-hidden="true">Fais glisser pour suivre le match →</p>
+    <ol class="dcx-steps">
+      <!-- 1. Pari en un clic -->
+      <li class="dcx-step">
+        <div class="dcx-when"><span class="dcx-num">1</span>3 h avant le match</div>
+        <div class="dcx-screen" aria-label="Exemple de message du bot : pari en un clic">
+          <div class="dcx-chan"># pronos-ligue1</div>
+          <div class="dcx-msg">
+            <div class="dcx-av">PF</div>
+            <div class="dcx-body">
+              <div class="dcx-name">PronoFoot <span class="dcx-app">APP</span> <span class="dcx-time">18:00</span></div>
+              <div class="dcx-embed" style="--bar:var(--gold)">
+                <div class="dcx-title">⚡ PSG <span class="dcx-vs">VS</span> MARSEILLE</div>
+                <p><b>Qui gagne ?</b> Un clic suffit.<br>Coup d'envoi dans 3 heures · 21:00</p>
+                <p class="dcx-small">🎯 Le score exact rapporte <b>3 points</b> : <code>/pari</code></p>
+                <div class="dcx-foot">12 participants · pronos dévoilés au coup d'envoi</div>
+              </div>
+              <div class="dcx-btns"><span class="b1">PSG</span><span class="b2">🤝 Nul</span><span class="b1">MARSEILLE</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="dcx-cap"><b>Pari en un clic</b> pour ceux qui passent en coup de vent, score exact pour viser les 3 points.</p>
+      </li>
+
+      <!-- 2. Grille des pronos -->
+      <li class="dcx-step">
+        <div class="dcx-when"><span class="dcx-num">2</span>Coup d'envoi</div>
+        <div class="dcx-screen" aria-label="Exemple de message du bot : grille des pronostics">
+          <div class="dcx-chan"># résultats-ligue1</div>
+          <div class="dcx-msg">
+            <div class="dcx-av">PF</div>
+            <div class="dcx-body">
+              <div class="dcx-name">PronoFoot <span class="dcx-app">APP</span> <span class="dcx-time">21:00</span></div>
+              <div class="dcx-embed" style="--bar:#a3e635">
+                <div class="dcx-title">🔮 Les pronos — PSG-MARSEILLE</div>
+                <p><b>12 joueurs</b> ont tenté leur chance.</p>
+                <div class="dcx-bars">
+                  <div><span>🏠 PSG</span><i style="--v:58%"></i><em>7</em></div>
+                  <div><span>🤝 Nul</span><i style="--v:17%"></i><em>2</em></div>
+                  <div><span>✈️ OM</span><i style="--v:25%"></i><em>3</em></div>
+                </div>
+                <div class="dcx-picks">
+                  <div><code>2-1</code> <span class="dcx-at">@Zizou92</span> <span class="dcx-at">@LaMouette</span></div>
+                  <div><code>1-1</code> <span class="dcx-at">@TontonRudi</span></div>
+                  <div><code>0-2</code> <span class="dcx-at">@JeanKevin</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="dcx-cap"><b>Les paris sont clos</b> : tout le monde découvre qui a pronostiqué quoi. Les débats commencent.</p>
+      </li>
+
+      <!-- 3. Live -->
+      <li class="dcx-step">
+        <div class="dcx-when"><span class="dcx-num">3</span>Pendant le match</div>
+        <div class="dcx-screen" aria-label="Exemple de message du bot : score en direct">
+          <div class="dcx-chan"># résultats-ligue1</div>
+          <div class="dcx-msg">
+            <div class="dcx-av">PF</div>
+            <div class="dcx-body">
+              <div class="dcx-name">PronoFoot <span class="dcx-app">APP</span> <span class="dcx-time">mis à jour chaque minute</span></div>
+              <div class="dcx-embed" style="--bar:var(--fr-blue)">
+                <div class="dcx-title"><span class="dcx-live"></span>LIVE LIGUE 1</div>
+                <div class="dcx-score"><span>PSG</span><b>2-1</b><span>OM</span></div>
+                <div class="dcx-min">⏱️ 74'</div>
+                <div class="dcx-facts">
+                  <div>⚽ 12' <b>Martin</b></div>
+                  <div class="r">🟨 31' <b>Diallo</b></div>
+                  <div class="r">⚽ 55' <b>Lopez</b></div>
+                  <div>⚽ 68' <b>Petit</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="dcx-cap"><b>Le live</b> avec buteurs et cartons. Une équipe mène de 2 buts et s'effondre ? Alerte <b>❄️ LA CLIM</b>.</p>
+      </li>
+
+      <!-- 4. Résultat -->
+      <li class="dcx-step">
+        <div class="dcx-when"><span class="dcx-num">4</span>Coup de sifflet final</div>
+        <div class="dcx-screen" aria-label="Exemple de message du bot : résultat et points">
+          <div class="dcx-chan"># résultats-ligue1</div>
+          <div class="dcx-msg">
+            <div class="dcx-av">PF</div>
+            <div class="dcx-body">
+              <div class="dcx-name">PronoFoot <span class="dcx-app">APP</span> <span class="dcx-time">22:52</span></div>
+              <div class="dcx-embed" style="--bar:var(--gold)">
+                <div class="dcx-title">🏁 Terminé : PSG-MARSEILLE (2-1)</div>
+                <p>🎯 <b>PERFECT (+3)</b> : <span class="dcx-at">@Zizou92</span> <span class="dcx-at">@LaMouette</span></p>
+                <p>✅ <b>Bien vu (+1)</b> : <span class="dcx-at">@Kenji</span> <span class="dcx-at">@Mika</span></p>
+                <p class="dcx-shame">❌ <b>Le Mur de la Honte</b><br><i>« Même mon chat aurait fait mieux, et il dort 20 h par jour. »</i><br>👉 <span class="dcx-at">@JeanKevin</span></p>
+                <div class="dcx-gif" aria-hidden="true">GIF</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="dcx-cap"><b>Points comptés tout seuls</b>, classement mis à jour, et un GIF de chambrage pour ceux qui se sont plantés.</p>
+      </li>
+    </ol>
+    <p class="dcx-note">Exemples illustratifs : pseudos et scores inventés.</p>
   </div>
 </section>
 
